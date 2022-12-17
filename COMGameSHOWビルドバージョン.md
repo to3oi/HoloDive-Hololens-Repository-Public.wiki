@@ -3,7 +3,7 @@
 - [COMGameSHOW1.0.0](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/releases/tag/1.0.0)<br>
 
 # サンプル動画
-
+- 準備中
 # 画像認識用画像
 ### スタートデバイス
 ![スタートデバイス](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/blob/main/Image/Wiki/COMGameSHOW/001.jpg?raw=false)
