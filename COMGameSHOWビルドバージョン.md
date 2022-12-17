@@ -5,7 +5,7 @@
 # サンプル動画
 
 # 画像認識用画像
-## スタートデバイス
+### スタートデバイス
 ![スタートデバイス](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/blob/main/Image/Wiki/COMGameSHOW/001.jpg?raw=false)
 ## 警告画面
 ![警告画面](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/blob/main/Image/Wiki/COMGameSHOW/002.jpg?raw=false)
