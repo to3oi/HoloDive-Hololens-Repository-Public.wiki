@@ -14,7 +14,7 @@
 ![謎を解く鍵](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/blob/main/Image/Wiki/WeareTECH.C/InGameMystery/002.png?raw=false)
 
 <details>
-<summary>回答</summary>
+<summary>答えと最後の謎</summary>
 
 ### 鍵を重ねた画像
 ![鍵を重ねた画像](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/blob/main/Image/Wiki/WeareTECH.C/InGameMystery/003.png?raw=false)
