@@ -2,7 +2,7 @@
 - [COMGameSHOW1.0.1](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/releases/tag/1.0.1)<br>
 - [COMGameSHOW1.0.0](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/releases/tag/1.0.0)<br>
 
-# サンプル動画
+# プレイ動画サンプル
 [![動画リンクはこちら](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/blob/main/Image/Wiki/COMGameSHOW/COMGameShow1.0.1%20PlayMovieSampleThumbnail.png?raw=false)](https://youtu.be/smT1GH2vxLM)
 
 # 画像認識用画像
