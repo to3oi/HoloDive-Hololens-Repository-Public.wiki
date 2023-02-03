@@ -18,3 +18,4 @@
 ![監視モニター](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/blob/main/Image/Wiki/COMGameSHOW/005.jpg?raw=false)
 ### マスターPC
 ![マスターPC](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/blob/main/Image/Wiki/COMGameSHOW/006.jpg?raw=false)
+出現したKeypadに「0603」と入力
