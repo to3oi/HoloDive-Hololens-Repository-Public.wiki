@@ -6,3 +6,4 @@ Welcome to the HoloDive-Hololens-Repository-Public wiki!
 
 # ゲーム内データなど
 - [COMGameSHOWビルドバージョン](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/wiki/COMGameSHOW%E3%83%93%E3%83%AB%E3%83%89%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3)
+- [We are TECH.Cビルドバージョン](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/wiki/We-are-TECH.C%E3%83%93%E3%83%AB%E3%83%89%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3)
