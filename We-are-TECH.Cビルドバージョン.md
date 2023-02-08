@@ -1,8 +1,6 @@
 # 対象ビルドバージョン
-- 準備中
-<!-- 
-- [We are TECH.C2.0.0](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/releases/tag/)<br>
--->
+- [We are TECH.C2.0.1](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/releases/tag/2.0.1)<br>
+
 # サンプル動画
 - 準備中
 # ゲーム内の謎解き
