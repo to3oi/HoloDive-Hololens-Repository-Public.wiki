@@ -1,5 +1,7 @@
 # 対象ビルドバージョン
-- [We are TECH.C2.0.1](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/releases/tag/2.0.1)<br>
+- [We are TECH.C2.0.0 <非推奨>](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/releases/tag/2.0.0)<br>
+- [We are TECH.C2.0.1 <非推奨>](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/releases/tag/2.0.1)<br>
+- [We are TECH.C2.0.2](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/releases/tag/2.0.2)<br>
 
 # サンプル動画
 - 準備中
