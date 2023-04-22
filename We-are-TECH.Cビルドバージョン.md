@@ -3,8 +3,6 @@
 - [We are TECH.C2.0.1 <非推奨>](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/releases/tag/2.0.1)<br>
 - [We are TECH.C2.0.2](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/releases/tag/2.0.2)<br>
 
-# サンプル動画
-- 準備中
 # ゲーム内の謎解き
 ### パンフレット 外面
 ![パンフレット 外面](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/blob/main/Image/Wiki/WeareTECH.C/InGameMystery/000.png?raw=false)
