@@ -1,4 +1,8 @@
 Welcome to the HoloDive-Hololens-Repository-Public wiki!
+# 最終更新版の実機映像
+[![動画リンクはこちら](https://github.com/tomoi/HoloDive-Hololens-Repository-Public/blob/main/Image/Wiki/HoloDivePlayMovieFinalVersion.png?raw=false)](https://youtu.be/DDsmgqe1hIo)
+
+
 # ストーリー
 未来と過去に干渉する研究をしているあゆむ研究所。<br>
 プレイヤーはこの研究所の研究員。<br>
